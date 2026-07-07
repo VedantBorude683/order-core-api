@@ -3,7 +3,7 @@ package com.company.order_core_api.dto;
 public class OrderResponse {
 
     // The baseline: Securely using an Integer
-    private Integer orderId;
+    private String orderId;
     private Double amount;
     private String status;
 
